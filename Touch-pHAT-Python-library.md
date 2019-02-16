@@ -20,3 +20,6 @@ Try enhancing the Python game to:
 * Keep track of the high score so the player can try to beat it.
 * Add a timer to limit how much time a player has to try to repeat the sequence.
 * Let the player choose different difficulty levels (less LEDs in play, less time to respond, faster LED displays, etc.) to vary the game play.
+
+## Additional Reading
+* [Physical Computing with Python](https://projects.raspberrypi.org/en/projects/physical-computing)
