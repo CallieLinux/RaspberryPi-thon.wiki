@@ -1,7 +1,5 @@
 ![Python + Raspberry Pi](https://cdn-images-1.medium.com/max/1200/1*ylvkldd2jkFaSSpn8MdVTQ.png)
 
-***
-
 ## Ingredients
 
 * [Raspberry Pi Zero Budget Pack - Includes Pi Zero v1.3](https://www.adafruit.com/product/2817)
