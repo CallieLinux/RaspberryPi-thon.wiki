@@ -6,7 +6,6 @@
 1. [GPIO/I<sup>2</sup>C Overview](https://github.com/CallieLinux/RaspberryPi-thon/wiki/GPIO-I2C-Overview)
 1. [Connecting to the Raspberry Pi](https://github.com/CallieLinux/RaspberryPi-thon/wiki/Connecting-to-the-Raspberry-Pi)
 1. [Touch pHAT Python library](https://github.com/CallieLinux/RaspberryPi-thon/wiki/Touch-pHAT-Python-library)
-1. [Touch pHAT Python library](https://github.com/CallieLinux/RaspberryPi-thon/wiki/Touch-pHAT-Python-library)
 
 ## Ingredients
 
