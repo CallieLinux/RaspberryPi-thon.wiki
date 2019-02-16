@@ -4,8 +4,6 @@
 
 **Additional Reading**: https://www.raspberrypi.org/documentation/usage/gpio/
 
-***
-
 ## I<sup>2</sup>C
 
 **I<sup>2</sup>C** is a communication protocol that allows chips to talk to one another. Many Raspberry Pi add-ons use I<sup>2</sup>C to communicate with the Raspberry Pi.
