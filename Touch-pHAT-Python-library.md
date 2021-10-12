@@ -1,8 +1,8 @@
-Pimoroni creates a Python library for each pHAT. Walk through the [Getting Started with Touch pHAT](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-touch-phat) tutorial to learn more about it.
+Pimoroni creates a Python library for each pHAT. Walkthrough the [Getting Started with Touch pHAT](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-touch-phat) tutorial to learn more about it.
 
 ## Pearl Presses
 
-Pearl Presses is a Simon Says based written in Python using the Touch pHAT library. You can find the Python script in the code section of this repo. 
+Pearl Presses is a Simon Says based game written in Python using the Touch pHAT library. You can find the Python script in the code section of this repo. 
 
 Run the game using the command:
 
